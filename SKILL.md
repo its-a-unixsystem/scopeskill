@@ -235,6 +235,8 @@ sv-cli download /teamworkbridge/document/<doc-id> --out ./downloaded.pdf
 sv-cli teamwork upload ./invoice.pdf --collection <collection-id> --tag "Finance"
 ```
 
+**Older versions:** downloads always return the latest version; no REST route serves an earlier one. Older versions are only downloadable from the Teamwork web UI. See `references/teamworkbridge.md`.
+
 ## Pagination & Advanced Queries
 
 Commands like `search` and `list` support pagination out of the box:

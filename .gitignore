@@ -15,6 +15,7 @@ dist/
 .devin/
 .windsurf/
 .pi/
+.playwright-mcp/
 
 .gemini/
 gha-creds-*.json
